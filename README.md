@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Sajal Tikariya — Full Stack Developer" width="100%" />
+<img src="assets/profile.png" alt="Sajal Tikariya — Full Stack Developer" width="100%" />
 
 <br/>
 
@@ -14,27 +14,18 @@
 
 ## 👋 About Me
 
-<table>
-  <tr>
-    <td width="60%" valign="center">
+<div align="center">
 
 ### Hi there! I'm **Sajal Tikariya** ☀️
 
-- 🔭 I’m currently working on **exciting web development projects**
-- 🌱 I’m currently learning **new frameworks & technologies**
-- 👯 I’m looking to collaborate on **open source projects**
-- 💬 Ask me about **HTML, CSS & JavaScript**
-- ☀️ Fun fact: I love **light theme** — clean, bright & easy on the eyes!
-- 📫 Reach me through the links below
+🔭 I’m currently working on **exciting web development projects**
+🌱 I’m currently learning **new frameworks & technologies**
+👯 I’m looking to collaborate on **open source projects**
+💬 Ask me about **HTML, CSS & JavaScript**
+☀️ Fun fact: I love **light theme** — clean, bright & easy on the eyes!
+📫 Reach me through the links below
 
-</td>
-<td width="40%" valign="center">
-
-<img src="assets/coding.png" alt="Sajal coding" width="90%" />
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -105,27 +96,14 @@
 
 ## 🤝 Let's Connect
 
-<table>
-  <tr>
-    <td width="55%" valign="center">
+<div align="center">
 
 ### Got a project or an idea? ☕
 
-I'm always open to interesting conversations,
-collaborations and new opportunities.
-
+I'm always open to interesting conversations, collaborations and new opportunities.
 Feel free to reach out — my inbox is always open!
 
-</td>
-<td width="45%" valign="center">
-
-<img src="assets/connect.png" alt="Let's connect" width="90%" />
-
-</td>
-</tr>
-</table>
-
-<div align="center">
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-sajaltikariya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sajaltikariya)
 [![Profile Views](https://img.shields.io/badge/Profile-Views-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://komarev.com/ghpvc/?username=sajaltikariya)
